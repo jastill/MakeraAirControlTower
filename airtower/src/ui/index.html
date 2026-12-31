@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="key" content="__KEY__">
+<title>Airtower</title><link rel="icon" href="data:,"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><b class="brand">Airtower</b><span id="job"></span><span class="grow"></span><span id="busy" role="status"></span><span id="mach"></span><button id="ai">Connect an assistant</button><button id="stop" class="stop" hidden>Stop now</button></header>
+<nav id="tabs" aria-label="Job steps"></nav>
+<main><section id="panel"></section>
+<section id="view"><canvas id="gl" aria-label="3D view of the stock"></canvas><div id="drop">Drop a file here<small>SVG, DXF, STL, STEP, OBJ, 3MF or G-code</small></div>
+<div id="legend"></div>
+<div id="play" hidden><button id="pp" aria-label="Play">Play</button><input id="seek" type="range" min="0" max="1000" value="1000" aria-label="Position in the job"><span id="time"></span><select id="speed" aria-label="Playback speed"><option value="1">Real time</option><option value="10">10x</option><option value="60" selected>60x</option><option value="300">300x</option></select><label class="chk"><input type="checkbox" id="paths" checked> Paths</label></div></section></main>
+<div id="toast" role="alert"></div><dialog id="dlg"></dialog>
+<script type="module" src="app.js"></script>
+</body></html>

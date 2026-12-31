@@ -1,0 +1,91 @@
+{
+  "name": "airtower",
+  "productName": "Airtower",
+  "version": "0.1.1",
+  "description": "Design to cut for the Makera Carvera Air: import, toolpaths, simulation, machine control and MCP",
+  "author": "Airtower",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "start": "npm run build && node dist/server.mjs",
+    "demo": "npm run build && node dist/server.mjs --demo",
+    "app": "npm run build && electron .",
+    "dist:mac": "npm run build && node scripts/licenses.mjs && electron-builder --mac",
+    "dist:win": "npm run build && node scripts/licenses.mjs && electron-builder --win"
+  },
+  "dependencies": {
+    "@fontsource/oswald": "^5.3.1",
+    "@fontsource/pacifico": "^5.3.1",
+    "@fontsource/roboto": "^5.3.1",
+    "@fontsource/roboto-slab": "^5.3.1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "clipper-lib": "^6.4.2",
+    "d3-delaunay": "^6.0.6",
+    "dxf": "^5.3.1",
+    "fast-xml-parser": "^5.12.2",
+    "fflate": "^0.8.4",
+    "fontkit": "^3.1.1",
+    "occt-import-js": "^0.0.23",
+    "svgpath": "^2.7.3",
+    "three": "^0.188.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/d3-delaunay": "^6.0.4",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "build": {
+    "appId": "app.airtower.desktop",
+    "productName": "Airtower",
+    "asar": false,
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "electron/**",
+      "dist/**",
+      "package.json",
+      "THIRD_PARTY.txt",
+      "!node_modules/**"
+    ],
+    "icon": "build/icon.png",
+    "artifactName": "Airtower-${version}-${os}-${arch}.${ext}",
+    "mac": {
+      "category": "public.app-category.graphics-design",
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "extendInfo": {
+        "NSLocalNetworkUsageDescription": "Airtower finds and controls your Carvera Air on your network."
+      }
+    },
+    "win": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}

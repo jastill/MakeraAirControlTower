@@ -1,0 +1,2945 @@
+[
+{
+"id": "makera-metal-1-3mm",
+"name": "Makera Metal - 1 x 3mm",
+"kind": "ball",
+"diameter": 1.0,
+"flutes": 2,
+"fluteLength": 3.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": true
+},
+{
+"id": "2-flute-ball-nose-1-4mm",
+"name": "2 Flute Ball Nose 1 x 4mm",
+"kind": "ball",
+"diameter": 1.0,
+"flutes": 2,
+"fluteLength": 4.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-metal-1.5-4.5mm",
+"name": "Makera Metal - 1.5 x 4.5mm",
+"kind": "ball",
+"diameter": 1.5,
+"flutes": 2,
+"fluteLength": 4.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": true
+},
+{
+"id": "2-flute-ball-nose-1.5-8mm",
+"name": "2 Flute Ball Nose 1.5 x 8mm",
+"kind": "ball",
+"diameter": 1.5,
+"flutes": 2,
+"fluteLength": 8.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-metal-2-6mm",
+"name": "Makera Metal - 2 x 6mm",
+"kind": "ball",
+"diameter": 2.0,
+"flutes": 2,
+"fluteLength": 6.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": true
+},
+{
+"id": "2-flute-ball-nose-2-12mm",
+"name": "2 Flute Ball Nose 2 x 12mm",
+"kind": "ball",
+"diameter": 2.0,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-metal-2.5-7.5mm",
+"name": "Makera Metal - 2.5 x 7.5mm",
+"kind": "ball",
+"diameter": 2.5,
+"flutes": 2,
+"fluteLength": 7.5,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "2-flute-ball-nose-2.5-15mm",
+"name": "2 Flute Ball Nose 2.5 x 15mm",
+"kind": "ball",
+"diameter": 2.5,
+"flutes": 2,
+"fluteLength": 15.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-metal-3.175-10mm",
+"name": "Makera Metal - 3.175 x 10mm",
+"kind": "ball",
+"diameter": 3.175,
+"flutes": 2,
+"fluteLength": 10.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "2-flute-ball-nose-3.175-22",
+"name": "2 Flute Ball Nose 3.175 x 22",
+"kind": "ball",
+"diameter": 3.175,
+"flutes": 2,
+"fluteLength": 22.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-ball-endmill-metal-4-12mm",
+"name": "Makera Ball Endmill Metal - 4 x 12mm",
+"kind": "ball",
+"diameter": 4.0,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 4.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "makera-ball-endmill-4-12mm",
+"name": "Makera Ball Endmill - 4 x 12mm",
+"kind": "ball",
+"diameter": 4.0,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-ball-endmill-4-22mm",
+"name": "Makera Ball Endmill - 4 x 22mm",
+"kind": "ball",
+"diameter": 4.0,
+"flutes": 2,
+"fluteLength": 22.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-ball-endmill-4-32mm",
+"name": "Makera Ball Endmill - 4 x 32mm",
+"kind": "ball",
+"diameter": 4.0,
+"flutes": 2,
+"fluteLength": 32.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-ball-endmill-6-12mm",
+"name": "Makera Ball Endmill - 6 x 12mm",
+"kind": "ball",
+"diameter": 6.0,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-ball-endmill-metal-6-18mm",
+"name": "Makera Ball Endmill Metal - 6 x 18mm",
+"kind": "ball",
+"diameter": 6.0,
+"flutes": 2,
+"fluteLength": 18.0,
+"shank": 6.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "makera-ball-endmill-6-22mm",
+"name": "Makera Ball Endmill - 6 x 22mm",
+"kind": "ball",
+"diameter": 6.0,
+"flutes": 2,
+"fluteLength": 22.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "makera-ball-endmill-6-32mm",
+"name": "Makera Ball Endmill - 6 x 32mm",
+"kind": "ball",
+"diameter": 6.0,
+"flutes": 2,
+"fluteLength": 32.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "0.5-8.5mm-drill",
+"name": "0.5 x 8.5mm Drill",
+"kind": "drill",
+"diameter": 0.5,
+"flutes": 2,
+"fluteLength": 8.5,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 10000,
+"plunge": 100
+},
+"brass": {
+"rpm": 10000,
+"plunge": 100
+},
+"carbon": {
+"rpm": 10000,
+"plunge": 200
+},
+"copper": {
+"rpm": 10000,
+"plunge": 100
+},
+"hardwood": {
+"rpm": 10000,
+"plunge": 300
+},
+"fr4": {
+"rpm": 10000,
+"plunge": 200
+},
+"plastic": {
+"rpm": 10000,
+"plunge": 300
+},
+"softwood": {
+"rpm": 10000,
+"plunge": 300
+}
+},
+"metal": false
+},
+{
+"id": "1-10mm-drill",
+"name": "1 x 10mm Drill",
+"kind": "drill",
+"diameter": 1.0,
+"flutes": 2,
+"fluteLength": 10.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 10000,
+"plunge": 100
+},
+"brass": {
+"rpm": 10000,
+"plunge": 100
+},
+"carbon": {
+"rpm": 10000,
+"plunge": 200
+},
+"copper": {
+"rpm": 10000,
+"plunge": 100
+},
+"hardwood": {
+"rpm": 10000,
+"plunge": 300
+},
+"fr4": {
+"rpm": 10000,
+"plunge": 200
+},
+"plastic": {
+"rpm": 10000,
+"plunge": 300
+},
+"softwood": {
+"rpm": 10000,
+"plunge": 300
+}
+},
+"metal": false
+},
+{
+"id": "1.5-12mm-drill",
+"name": "1.5 x 12mm Drill",
+"kind": "drill",
+"diameter": 1.5,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 10000,
+"plunge": 100
+},
+"brass": {
+"rpm": 10000,
+"plunge": 100
+},
+"carbon": {
+"rpm": 10000,
+"plunge": 200
+},
+"copper": {
+"rpm": 10000,
+"plunge": 100
+},
+"hardwood": {
+"rpm": 10000,
+"plunge": 300
+},
+"fr4": {
+"rpm": 10000,
+"plunge": 200
+},
+"plastic": {
+"rpm": 10000,
+"plunge": 300
+},
+"softwood": {
+"rpm": 10000,
+"plunge": 300
+}
+},
+"metal": false
+},
+{
+"id": "2-12mm-drill",
+"name": "2 x 12mm Drill",
+"kind": "drill",
+"diameter": 2.0,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 10000,
+"plunge": 100
+},
+"brass": {
+"rpm": 10000,
+"plunge": 100
+},
+"carbon": {
+"rpm": 10000,
+"plunge": 200
+},
+"copper": {
+"rpm": 10000,
+"plunge": 100
+},
+"hardwood": {
+"rpm": 10000,
+"plunge": 300
+},
+"fr4": {
+"rpm": 10000,
+"plunge": 200
+},
+"plastic": {
+"rpm": 10000,
+"plunge": 300
+},
+"softwood": {
+"rpm": 10000,
+"plunge": 300
+}
+},
+"metal": false
+},
+{
+"id": "2.5-12mm-drill",
+"name": "2.5 x 12mm Drill",
+"kind": "drill",
+"diameter": 2.5,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 10000,
+"plunge": 100
+},
+"brass": {
+"rpm": 10000,
+"plunge": 100
+},
+"carbon": {
+"rpm": 10000,
+"plunge": 200
+},
+"copper": {
+"rpm": 10000,
+"plunge": 100
+},
+"hardwood": {
+"rpm": 10000,
+"plunge": 300
+},
+"fr4": {
+"rpm": 10000,
+"plunge": 200
+},
+"plastic": {
+"rpm": 10000,
+"plunge": 300
+},
+"softwood": {
+"rpm": 10000,
+"plunge": 300
+}
+},
+"metal": false
+},
+{
+"id": "3-12mm-drill",
+"name": "3 x 12mm Drill",
+"kind": "drill",
+"diameter": 3.0,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 10000,
+"plunge": 100
+},
+"brass": {
+"rpm": 10000,
+"plunge": 100
+},
+"carbon": {
+"rpm": 10000,
+"plunge": 200
+},
+"copper": {
+"rpm": 10000,
+"plunge": 100
+},
+"hardwood": {
+"rpm": 10000,
+"plunge": 300
+},
+"fr4": {
+"rpm": 10000,
+"plunge": 200
+},
+"plastic": {
+"rpm": 10000,
+"plunge": 300
+},
+"softwood": {
+"rpm": 10000,
+"plunge": 300
+}
+},
+"metal": false
+},
+{
+"id": "3.175-12mm-drill",
+"name": "3.175 x 12mm Drill",
+"kind": "drill",
+"diameter": 3.175,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 10000,
+"plunge": 100
+},
+"brass": {
+"rpm": 10000,
+"plunge": 100
+},
+"carbon": {
+"rpm": 10000,
+"plunge": 200
+},
+"copper": {
+"rpm": 10000,
+"plunge": 100
+},
+"hardwood": {
+"rpm": 10000,
+"plunge": 300
+},
+"fr4": {
+"rpm": 10000,
+"plunge": 200
+},
+"plastic": {
+"rpm": 10000,
+"plunge": 300
+},
+"softwood": {
+"rpm": 10000,
+"plunge": 300
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-metal-1-3mm",
+"name": "Spiral O Metal 1 x 3mm",
+"kind": "flat",
+"diameter": 1.0,
+"flutes": 1,
+"fluteLength": 3.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.05
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.05
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-1-3mm",
+"name": "Spiral O 1 x 3mm",
+"kind": "flat",
+"diameter": 1.0,
+"flutes": 1,
+"fluteLength": 3.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "tin-coating-corn-bit-1-7mm",
+"name": "TiN Coating Corn Bit 1 x 7mm",
+"kind": "flat",
+"diameter": 1.0,
+"flutes": 2,
+"fluteLength": 7.0,
+"shank": 3.175,
+"presets": {
+"carbon": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.3
+},
+"fr4": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.3
+}
+},
+"cut": "corn",
+"metal": false
+},
+{
+"id": "spiral-o-metal-1.5-6mm",
+"name": "Spiral O Metal 1.5 x 6mm",
+"kind": "flat",
+"diameter": 1.5,
+"flutes": 1,
+"fluteLength": 6.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.05
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.05
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-1.5-8mm",
+"name": "Spiral O 1.5 x 8mm",
+"kind": "flat",
+"diameter": 1.5,
+"flutes": 1,
+"fluteLength": 8.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-metal-2-8mm",
+"name": "Spiral O Metal 2 x 8mm",
+"kind": "flat",
+"diameter": 2.0,
+"flutes": 1,
+"fluteLength": 8.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.15
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 1.0
+}
+},
+"metal": true
+},
+{
+"id": "tin-coating-corn-bit-2-10.5mm",
+"name": "TiN Coating Corn Bit 2 x 10.5mm",
+"kind": "flat",
+"diameter": 2.0,
+"flutes": 2,
+"fluteLength": 10.5,
+"shank": 3.175,
+"presets": {
+"carbon": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.3
+},
+"fr4": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.3
+}
+},
+"cut": "corn",
+"metal": false
+},
+{
+"id": "spiral-o-2-12mm",
+"name": "Spiral O 2 x 12mm",
+"kind": "flat",
+"diameter": 2.0,
+"flutes": 1,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 0.5
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 1.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-metal-2.5-12mm",
+"name": "Spiral O Metal 2.5 x 12mm",
+"kind": "flat",
+"diameter": 2.5,
+"flutes": 1,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-2.5-15mm",
+"name": "Spiral O 2.5 x 15mm",
+"kind": "flat",
+"diameter": 2.5,
+"flutes": 1,
+"fluteLength": 15.0,
+"shank": 2.5,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-metal-3.175-12mm",
+"name": "Spiral O Metal 3.175 x 12mm",
+"kind": "flat",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "tin-coating-corn-bit-3.175-12mm",
+"name": "TiN Coating Corn Bit 3.175 x 12mm",
+"kind": "flat",
+"diameter": 3.175,
+"flutes": 2,
+"fluteLength": 12.0,
+"shank": 3.175,
+"presets": {
+"carbon": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.3
+},
+"fr4": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 0.3
+}
+},
+"cut": "corn",
+"metal": false
+},
+{
+"id": "spiral-o-3.175-17mm",
+"name": "Spiral O 3.175 x 17mm",
+"kind": "flat",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 17.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-3.175-25mm",
+"name": "Spiral O 3.175 x 25mm",
+"kind": "flat",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 25.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-3.175-32mm",
+"name": "Spiral O 3.175 x 32mm",
+"kind": "flat",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 32.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-3.175-42mm",
+"name": "Spiral O 3.175 x 42mm",
+"kind": "flat",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 42.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 300,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-metal-4-12mm",
+"name": "Spiral O Metal 4 x 12mm",
+"kind": "flat",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 12.0,
+"shank": 4.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-metal-4-17mm",
+"name": "Spiral O Metal 4 x 17mm",
+"kind": "flat",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 17.0,
+"shank": 4.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-metal-4-22mm",
+"name": "Spiral O Metal 4 x 22mm",
+"kind": "flat",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 22.0,
+"shank": 4.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-4-22mm",
+"name": "Spiral O 4 x 22mm",
+"kind": "flat",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 22.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-4-25mm",
+"name": "Spiral O 4 x 25mm",
+"kind": "flat",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 25.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-4-32mm",
+"name": "Spiral O 4 x 32mm",
+"kind": "flat",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 32.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-metal-6-17mm-dlc",
+"name": "Spiral O Metal 6 x 17mm DLC",
+"kind": "flat",
+"diameter": 6.0,
+"flutes": 1,
+"fluteLength": 17.0,
+"shank": 6.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-6-22mm-bright",
+"name": "Spiral O 6 x 22mm Bright",
+"kind": "flat",
+"diameter": 6.0,
+"flutes": 1,
+"fluteLength": 22.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-metal-6-25mm-dlc",
+"name": "Spiral O Metal 6 x 25mm DLC",
+"kind": "flat",
+"diameter": 6.0,
+"flutes": 1,
+"fluteLength": 25.0,
+"shank": 6.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-metal-6-30mm-dlc",
+"name": "Spiral O Metal 6 x 30mm DLC",
+"kind": "flat",
+"diameter": 6.0,
+"flutes": 1,
+"fluteLength": 25.0,
+"shank": 6.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": true
+},
+{
+"id": "spiral-o-6-25mm-bright",
+"name": "Spiral O 6 x 25mm Bright",
+"kind": "flat",
+"diameter": 6.0,
+"flutes": 1,
+"fluteLength": 25.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "spiral-o-6-32mm-bright",
+"name": "Spiral O 6 x 32mm Bright",
+"kind": "flat",
+"diameter": 6.0,
+"flutes": 1,
+"fluteLength": 32.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 10000,
+"feed": 1000,
+"plunge": 300,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 10000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 2.0
+}
+},
+"metal": false
+},
+{
+"id": "uv-solder-mask-removal-tool",
+"name": "UV Solder Mask Removal Tool",
+"kind": "vbit",
+"diameter": 2.0,
+"flutes": 1,
+"fluteLength": 3.0,
+"shank": 6.0,
+"presets": {
+"fr4": {
+"rpm": 8000,
+"feed": 400,
+"plunge": 200,
+"stepdown": 0.2
+}
+},
+"angle": 30.0,
+"tip": 0.3,
+"metal": false
+},
+{
+"id": "chamfering-bit-1-8in-shank",
+"name": "Chamfering Bit - 1/8\u2033 Shank",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 2,
+"fluteLength": 3.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 600,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"carbon": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 1200,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 90.0,
+"tip": 0.1,
+"metal": false
+},
+{
+"id": "single-flute-engraving-metal-60-deg-.1mm",
+"name": "Single Flute Engraving Metal 60 deg, .1mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 8.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 60.0,
+"tip": 0.1,
+"metal": true
+},
+{
+"id": "single-flute-engraving-metal-30-deg-.2mm",
+"name": "Single Flute Engraving Metal 30 deg, .2mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.2,
+"metal": true
+},
+{
+"id": "single-flute-engraving-metal-30-deg-.3mm",
+"name": "Single Flute Engraving Metal 30 deg, .3mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.3,
+"metal": true
+},
+{
+"id": "single-flute-engraving-metal-30-deg-.4mm",
+"name": "Single Flute Engraving Metal 30 deg, .4mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.4,
+"metal": true
+},
+{
+"id": "single-flute-engraving-metal-30-deg-.5mm",
+"name": "Single Flute Engraving Metal 30 deg, .5mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"aluminum": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 11950,
+"feed": 299,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 11950,
+"feed": 498,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.5,
+"metal": true
+},
+{
+"id": "single-flute-engraving-30-deg-.1mm",
+"name": "Single Flute Engraving 30 deg, .1mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.1,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.2mm",
+"name": "Single Flute Engraving 30 deg, .2mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.2,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.3mm",
+"name": "Single Flute Engraving 30 deg, .3mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.3,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.4mm",
+"name": "Single Flute Engraving 30 deg, .4mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.4,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.5mm",
+"name": "Single Flute Engraving 30 deg, .5mm",
+"kind": "vbit",
+"diameter": 3.175,
+"flutes": 1,
+"fluteLength": 9.0,
+"shank": 3.175,
+"presets": {
+"hardwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 11950,
+"feed": 997,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.5,
+"metal": false
+},
+{
+"id": "single-flute-engraving-metal-30-deg-.3mm-4mm-shaft",
+"name": "Single Flute Engraving Metal 30 deg, .3mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.3,
+"metal": true
+},
+{
+"id": "single-flute-engraving-metal-30-deg-.4mm-4mm-shaft",
+"name": "Single Flute Engraving Metal 30 deg, .4mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.4,
+"metal": true
+},
+{
+"id": "single-flute-engraving-metal-30-deg-.5mm-4mm-shaft",
+"name": "Single Flute Engraving Metal 30 deg, .5mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"aluminum": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.2
+},
+"brass": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"copper": {
+"rpm": 12000,
+"feed": 300,
+"plunge": 100,
+"stepdown": 0.1
+},
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"fr4": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 200,
+"stepdown": 0.1
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.5,
+"metal": true
+},
+{
+"id": "single-flute-engraving-30-deg-.1mm-4mm-shaft",
+"name": "Single Flute Engraving 30 deg, .1mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.1,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.2mm-4mm-shaft",
+"name": "Single Flute Engraving 30 deg, .2mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.2,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.3mm-4mm-shaft",
+"name": "Single Flute Engraving 30 deg, .3mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.3,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.4mm-4mm-shaft",
+"name": "Single Flute Engraving 30 deg, .4mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.4,
+"metal": false
+},
+{
+"id": "single-flute-engraving-30-deg-.5mm-4mm-shaft",
+"name": "Single Flute Engraving 30 deg, .5mm 4mm shaft",
+"kind": "vbit",
+"diameter": 4.0,
+"flutes": 1,
+"fluteLength": 7.0,
+"shank": 4.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 500,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 30.0,
+"tip": 0.5,
+"metal": false
+},
+{
+"id": "two-flute-engraving-bit-6mm-20-deg-.3-tip",
+"name": "Two Flute Engraving Bit - 6mm 20 deg .3 tip",
+"kind": "vbit",
+"diameter": 6.0,
+"flutes": 2,
+"fluteLength": 17.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 20.0,
+"tip": 0.3,
+"metal": false
+},
+{
+"id": "two-flute-engraving-bit-6mm-20-deg-.4-tip",
+"name": "Two Flute Engraving Bit - 6mm 20 deg .4 tip",
+"kind": "vbit",
+"diameter": 6.0,
+"flutes": 2,
+"fluteLength": 17.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 20.0,
+"tip": 0.4,
+"metal": false
+},
+{
+"id": "two-flute-engraving-bit-6mm-20-deg-.5-tip",
+"name": "Two Flute Engraving Bit - 6mm 20 deg .5 tip",
+"kind": "vbit",
+"diameter": 6.0,
+"flutes": 2,
+"fluteLength": 17.0,
+"shank": 6.0,
+"presets": {
+"hardwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"plastic": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 1.0
+},
+"softwood": {
+"rpm": 12000,
+"feed": 1000,
+"plunge": 500,
+"stepdown": 2.0
+}
+},
+"angle": 20.0,
+"tip": 0.5,
+"metal": false
+}
+]
