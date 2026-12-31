@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120mm" height="60mm" viewBox="0 0 120 60">
+<style>.b{fill:none;stroke:#000}</style>
+<rect class="b" x="0" y="0" width="120" height="60" rx="8"/>
+<g transform="translate(60 38)"><text x="0" y="0" font-family="Roboto Slab" font-weight="700" font-size="22" text-anchor="middle">Oak St</text></g>
+<path d="M10 50 Q 60 40 110 50 L110 52 Q60 42 10 52Z"/>
+</svg>
